@@ -29,18 +29,19 @@ A FastAPI-based blog management system with CRUD operations, like functionality,
 
 ## Project Structure
 
-backend-intern-crud/
-├── src/
-│ ├── init.py
-│ ├── main.py # FastAPI application entry point
-│ ├── database.py # Database connection setup
-│ ├── models.py # SQLAlchemy models
-│ ├── schemas.py # Pydantic schemas
-│ └── auth.py # Authentication utilities
-│ 
-├── requirements.txt # Python dependencies
-├── README.md # This documentation
-└── response.json # Sample test results
+```bash
+   backend-intern-crud/
+   ├── src/
+   │   ├── __init__.py
+   │   ├── main.py        # FastAPI application entry point
+   │   ├── database.py    # Database connection setup
+   │   ├── models.py      # SQLAlchemy models
+   │   ├── schemas.py     # Pydantic schemas
+   │   └── auth.py        # Authentication utilities
+   │
+   ├── requirements.txt   # Python dependencies
+   ├── README.md          # This documentation
+   └── response.json      # Sample test results
 
 
 
