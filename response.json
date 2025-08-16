@@ -1,0 +1,39 @@
+{"id":2,"username":"govind"}
+
+{
+    "id": 4,
+    "username": "govindkr3407"
+}
+
+
+{
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJnb3ZpbmRrcjM0MDciLCJleHAiOjE3NTUzNDU0MDR9.bvUOzvFqedRqItoJ5wHEO6I1j_tIoxqcQEzURCf_HaM",
+    "token_type": "bearer"
+}
+
+{
+    "title": "My Post from Collection",
+    "content": "This is the content of the post.",
+    "id": 1,
+    "author_id": 4,
+    "created_at": "2025-08-16T11:35:48.084578"
+}
+
+{
+    "title": "My Post from Collection",
+    "content": "This is the content of the post.",
+    "id": 1,
+    "author_id": 4,
+    "created_at": "2025-08-16T11:35:48.084578"
+}
+
+{
+    "title": "My Updated Title",
+    "content": "This is the updated content.",
+    "id": 1,
+    "author_id": 4,
+    "created_at": "2025-08-16T11:35:48.084578"
+}
+
+null
+
